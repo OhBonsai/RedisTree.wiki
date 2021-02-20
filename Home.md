@@ -23,4 +23,6 @@ Redis4.0以来，提供[redis-module](https://redis.io/topics/modules-intro#:~:t
 3. rust的ffi, 以及bingen如何帮组我们快速的与c交互
 4. [redismodule-rs](https://github.com/RedisLabsModules/redismodule-rs) 是如何封装redismoduel-api的
 5. 数据结构：在redis,实现一个tree的原生数据结构
-6. 工程化: 如何交叉编译，黑盒测试，docker
+6. 工程化: 如何交叉编译，黑盒测试，docker, deploy
+7. 类web开发: 权限管理/ratelimiter/middleware/全局字典
+8. 高可用

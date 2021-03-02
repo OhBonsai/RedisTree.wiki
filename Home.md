@@ -26,3 +26,4 @@ Redis4.0以来，提供[redis-module](https://redis.io/topics/modules-intro#:~:t
 6. 工程化: 如何交叉编译，黑盒测试，docker, deploy
 7. 类web开发: 权限管理/ratelimiter/middleware/全局字典
 8. 高可用
+9. 压力测试

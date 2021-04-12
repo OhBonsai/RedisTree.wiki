@@ -20,6 +20,7 @@ Redis4.0以来，提供[redis-module](https://redis.io/topics/modules-intro#:~:t
 这个时候，天空一声巨响，rust闪亮登场。 本文大概会粗浅的讲解如何开发用rust开发redis-module. 刚接触rust三个月，只有下班时间才能看看书，有错误大佬喷我教我便是。文章分为以下内容，很多地方都是浅尝则止，我也在不断探索
 1. 快速体验: 先上手写一个最简单的module
 2. redis module大概实现原理是什么，了解之后大概可以明白通过redis-module我们可以干嘛
+2. redis module和lua script的区别？ [DOC](https://redislabs.com/blog/writing-redis-modules/)
 3. rust的ffi, 以及bingen如何帮组我们快速的与c交互
 4. [redismodule-rs](https://github.com/RedisLabsModules/redismodule-rs) 是如何封装redismoduel-api的
 5. 数据结构：在redis,实现一个tree的原生数据结构
